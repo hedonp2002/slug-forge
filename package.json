@@ -1,0 +1,18 @@
+{
+  "name": "slug-forge",
+  "version": "0.1.0",
+  "description": "Turn titles into URL slugs with transliteration and collision suffixes.",
+  "type": "module",
+  "bin": {
+    "slugify": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/slug.test.ts"
+  },
+  "author": "hedonp2002",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
