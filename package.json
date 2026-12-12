@@ -8,7 +8,7 @@
   },
   "scripts": {
     "check": "node --experimental-strip-types --check src/cli.ts",
-    "test": "node --experimental-strip-types --test tests/slug.test.ts"
+    "test": "node --experimental-strip-types --test tests/slug.test.ts tests/cli.test.ts"
   },
   "author": "hedonp2002",
   "license": "MIT",
